@@ -72,7 +72,7 @@ def query_pdf_rag(question):
 # Gradio UI
 
 with gr.Blocks() as demo:
-    gr.Markdown("## RAG AI with Hugging Face & PDF Upload")
+    gr.Markdown("## AI Search Document Uploader")
 
     with gr.Row():
         file_upload = gr.File(label="Upload PDF files", file_types=[".pdf"], file_count="multiple")
