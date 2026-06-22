@@ -3,6 +3,7 @@ langchain-core
 langchain-community
 langchain-text-splitters
 langchain-huggingface
+langchain-ollama
 
 sentence-transformers
 transformers
@@ -10,9 +11,6 @@ torch
 
 faiss-cpu
 pymupdf
-
-google-generativeai
-langchain-google-genai
 
 python-dotenv
 tqdm
